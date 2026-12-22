@@ -1,46 +1,13 @@
-[UPDATE4.4.0]
-・Added the official map "Hyper Game Tournament"
-
-*Cross-play MOD maps will be implemented in the next update.
-
-[UpDate 4.3.0 Dark Deception Collaboration]
-Dark Deception Collaboration
-・Added a new official map: "Monkey Business"
-
-・Added Spectator Mode
-
-・Added motion sickness settings
-
-・Added a notification when the host closes the server from the settings
-
-・Updated the color of the player's name displayed at the bottom of the screen while spectating to match their role
-
-・Fixed an issue where Hiders' nameplates were not visible to Hunters during the reveal phase
-
-・Minor performance improvements
-
-[fix 4.2.1]
-・Fixed an issue where the connection was prone to disconnecting during gameplay on the Switch 2 version.
-・Increased the maximum host limit from 10 to 12 players on the Switch 2 version.
-・Fixed an issue where the value increment/decrement buttons could not be operated properly using a controller.
-・Fixed an issue where default team names in team battles remained in English instead of being translated.
-・Fixed an issue where team names were cut off in the team battle round display.
-
-[BIG UPDATE 4.2.0]
-・Added new mode: “Team Battle”
-・Added new maps: “Chaotic Kitchen” and “Paper Island”
-・Added new body types: “Macho,” “Octopus,” and “Polygon”
-
-・Changed the main UI
-・Added Overlook Lines (can be toggled in Options)
-・Adjusted random map selection so the same map is not chosen twice in a row
-・Changed the body selection screen
-・Adjusted Overlook Points earned from clones to 1/2 of those earned from the original body
-
-・Fixed an issue where the host could not earn Discovery Points
-・Fixed a rare issue where clones could not be removed
-・Reduced clone cooldown from 45 seconds to 5 seconds
-・Reduced network traffic
-・Fixed an issue where Petit Chameleon could be used through certain actions even when it was not allowed
-・Fixed an issue where characters moved up and down when close to each other
-・Fixed an issue where Overlook Points were hard to earn while doing certain poses
+[UPDATE 4.5.0 - NEW MODE SYSTEM]
+・A new mod system has been added
+https://mod.io/g/meccha-chameleon
+- Browse and install mods entirely in-game
+- Mods are playable on all platforms
+- All mods go through very strict security checks, so you can play with peace of mind
+- Workshop maps are still available: in Steam, go to Manage > Properties > Game Versions & Betas > Private Versions and enter "LegacyModVersion"
+・Global Illumination can now be set to Medium on the Windows version
+・Improved FPS stability and shadow quality on the Nintendo Switch 2 version
+* The disconnection issue that occurs when a Switch 2 player is hosting will be fixed in the next update.
+For now, you can reduce how often it happens by:
+・Joining a game hosted by a Steam player
+・Playing with around 5 players
